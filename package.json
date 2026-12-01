@@ -1,0 +1,38 @@
+{
+  "name": "sheetcraft-mcp",
+  "version": "1.0.0",
+  "description": "Local Excel (.xlsx / .csv) Intelligence MCP Server for Claude Code, Cursor, Windsurf, and Claude Desktop: inspect, audit broken formulas & truncated SUMs, diff workbooks, query sheets, and generate styled .xlsx workbooks 100% offline.",
+  "type": "module",
+  "bin": {
+    "sheetcraft-mcp": "./bin/sheetcraft-mcp.mjs"
+  },
+  "files": [
+    "bin/sheetcraft-mcp.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "excel",
+    "xlsx",
+    "spreadsheet",
+    "csv",
+    "claude-code",
+    "cursor",
+    "audit",
+    "diff",
+    "offline"
+  ],
+  "author": "MacAppKit <support@macappkit.com>",
+  "license": "MIT",
+  "homepage": "https://macappkit.com/mcp/sheetcraft/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hoanghoang290393/sheetcraft-mcp.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {}
+}
